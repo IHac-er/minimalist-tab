@@ -16,6 +16,9 @@ const SUPPORTED_TYPES = new Set([
     "image/avif"
 ]);
 
+const MAX_FILE_SIZE = 10 * 1024 * 1024;
+const MAX_IMAGE_PIXELS = 9_000_000;
+
 let hasWallpaper = false;
 let originatingTabId = null;
 
@@ -99,13 +102,24 @@ wallpaperInput.addEventListener("change", async () => {
         return;
     }
 
+    if (file.size > MAX_FILE_SIZE) {
+        status.textContent = "Wallpaper must be 10 MB or smaller.";
+        return;
+    }
+
     setBusy(true);
 
     try {
         status.textContent = "Validating wallpaper...";
 
         const bitmap = await createImageBitmap(file);
+        const pixels = bitmap.width * bitmap.height;
         bitmap.close();
+
+        if (pixels > MAX_IMAGE_PIXELS) {
+            status.textContent = "Wallpaper must not exceed 9 megapixels.";
+            return;
+        }
 
         status.textContent = "Saving wallpaper...";
 
