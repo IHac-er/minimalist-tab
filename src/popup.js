@@ -50,8 +50,7 @@ async function getActiveNewTab() {
         );
 
         return view ? { id: tab.id, view } : null;
-    } catch (error) {
-        console.error("Failed to identify new tab:", error);
+    } catch {
         return null;
     }
 }
@@ -65,8 +64,8 @@ async function refreshActiveNewTab() {
         if (tab && tab.id === originatingTabId) {
             tab.view.location.reload();
         }
-    } catch (error) {
-        console.error("Failed to refresh new tab:", error);
+    } catch {
+        // Wallpaper changes apply on the next new tab.
     }
 }
 
@@ -78,9 +77,8 @@ async function initialize() {
 
         hasWallpaper = Boolean(await getWallpaper());
         updateStatus();
-    } catch (error) {
+    } catch {
         status.textContent = "Failed to load wallpaper status.";
-        console.error(error);
     } finally {
         setBusy(false);
     }
@@ -116,9 +114,8 @@ wallpaperInput.addEventListener("change", async () => {
         hasWallpaper = true;
         updateStatus();
         await refreshActiveNewTab();
-    } catch (error) {
+    } catch {
         status.textContent = "Failed to save wallpaper.";
-        console.error(error);
     } finally {
         setBusy(false);
     }
@@ -135,9 +132,8 @@ removeButton.addEventListener("click", async () => {
         hasWallpaper = false;
         updateStatus();
         await refreshActiveNewTab();
-    } catch (error) {
+    } catch {
         status.textContent = "Failed to remove wallpaper.";
-        console.error(error);
     } finally {
         setBusy(false);
     }

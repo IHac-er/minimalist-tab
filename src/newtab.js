@@ -8,8 +8,8 @@ async function loadWallpaper() {
             const url = URL.createObjectURL(wallpaper);
             document.documentElement.style.backgroundImage = `url("${url}")`;
         }
-    } catch (error) {
-        console.error("Failed to load wallpaper:", error);
+    } catch {
+        // Fall back to the default blank background.
     }
 }
 
