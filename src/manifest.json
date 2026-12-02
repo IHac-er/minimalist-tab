@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "Minimalist Tab",
     "version": "1.0.0",
-    "description": "A minimal, wallpaper-only new tab page. Choose your own wallpaper",
+    "description": "A minimal, wallpaper-only new tab page for your browser. Choose your own wallpaper",
     "chrome_url_overrides": {
         "newtab": "index.html"
     },
