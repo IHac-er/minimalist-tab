@@ -1,5 +1,5 @@
 import {
-    getWallpaper,
+    wallpaperExists,
     saveWallpaper,
     removeWallpaper
 } from "./storage.js";
@@ -26,8 +26,6 @@ function updateStatus() {
     status.textContent = hasWallpaper
         ? "Wallpaper selected"
         : "No wallpaper selected";
-
-    removeButton.disabled = !hasWallpaper;
 }
 
 function setBusy(busy) {
@@ -78,7 +76,7 @@ async function initialize() {
     try {
         originatingTabId = (await getActiveNewTab())?.id ?? null;
 
-        hasWallpaper = Boolean(await getWallpaper());
+        hasWallpaper = await wallpaperExists();
         updateStatus();
     } catch {
         status.textContent = "Failed to load wallpaper status.";

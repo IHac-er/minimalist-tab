@@ -45,6 +45,15 @@ export async function getWallpaper() {
     return wallpaper ?? null;
 }
 
+export async function wallpaperExists() {
+    const count = await executeTransaction(
+        "readonly",
+        store => store.count(WALLPAPER_KEY)
+    );
+
+    return count > 0;
+}
+
 export async function saveWallpaper(image) {
     await executeTransaction(
         "readwrite",
