@@ -10,7 +10,7 @@
 
 <p align="center">
     <img src="https://img.shields.io/badge/version-1.0.0-black" alt="Version">
-    <img src="https://img.shields.io/badge/package-9.08%20KiB-brightgreen" alt="Package Size">
+    <img src="https://img.shields.io/badge/package-9.79%20KiB-brightgreen" alt="Package Size">
     <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="Dependencies">
     <img src="https://img.shields.io/badge/permissions-none-brightgreen" alt="Permissions">
     <img src="https://img.shields.io/badge/manifest-V3-blue" alt="Manifest V3">
@@ -29,7 +29,7 @@ Built with simplicity, performance and privacy in mind, Minimalist Tab uses only
 ## Features
 
 - **Distraction-free:** A clean new tab with nothing but your chosen wallpaper.
-- **Lightweight:** A complete compressed distribution package of just 9.08 KiB, including icons.
+- **Lightweight:** A complete compressed distribution package of just 9.79 KiB, including icons and license.
 - **Custom wallpaper:** Choose, replace or remove a wallpaper through a simple extension popup.
 - **Adaptive appearance:** Automatically supports light and dark color schemes.
 - **Persistent storage:** Your wallpaper remains available across browser sessions.
@@ -68,10 +68,11 @@ Minimalist Tab is designed to minimize unnecessary resource consumption without 
 | ----------------------- | -----------: |
 | Source code             |     8.72 KiB |
 | Extension icons         |     5.00 KiB |
-| Total uncompressed size |    13.72 KiB |
-| Compressed ZIP package  | **9.08 KiB** |
+| License                 |     1.02 KiB |
+| Total uncompressed size |    14.74 KiB |
+| Compressed ZIP package  | **9.79 KiB** |
 
-The complete extension consists of six source files and four PNG icons. All source code is readable and unminified.
+The complete extension consists of six source files and four PNG icons and one license. All source code is readable and unminified.
 
 ### Memory and CPU Consumption
 
