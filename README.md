@@ -94,21 +94,40 @@ Compared with the default Edge new tab page with a wallpaper, Minimalist Tab dem
 
 > These results represent individual observations from a Windows 11 system running Microsoft Edge, not averages from repeated controlled benchmarks. Actual resource consumption may vary depending on browser version, hardware, wallpaper resolution, image caching, garbage collection and other factors. JavaScript memory is not equivalent to total extension memory. The compressed package size refers to the locally generated ZIP distribution, not the final store-distributed package.
 
+
 ## Installation
 
-### Microsoft Edge Add-ons
+### Microsoft Edge Add-ons (Recommended)
 
-Official store publication is pending.
+[![Get it for Microsoft Edge](https://img.shields.io/badge/Get%20it%20for-Microsoft%20Edge-0078D4)]([STORE_URL](https://microsoftedge.microsoft.com/addons/detail/minimalist-tab/fagkpmcdgcdmbkgfmcojkdjfcfkclnli))
+
+1. Visit the official Microsoft Edge Add-ons listing.
+2. Click **Get** and confirm the installation.
+3. Open `edge://extensions/`.
+4. Enable Minimalist Tab if it has been automatically disabled.
+5. Open a new tab and confirm the change if prompted.
+
+> [!NOTE]
+> Microsoft Edge may automatically disable extensions that replace
+> the default new tab page as part of its built-in browser settings
+> protection. This is expected browser behavior.
+>
+> Simply enable Minimalist Tab from `edge://extensions/`.
+> Developer mode is not required.
+>
+> [Learn more from Microsoft](https://support.microsoft.com/en-gb/edge/why-does-microsoft-edge-turn-off-extensions-i-ve-installed).
 
 ### Manual Installation
 
-1. Download or clone this repository.
+1. Download the extension ZIP from the GitHub Releases section,
+   or clone this repository.
 2. Extract the downloaded archive, if applicable.
 3. Open Microsoft Edge.
 4. Navigate to `edge://extensions/`.
 5. Enable **Developer mode**.
 6. Click **Load unpacked**.
-7. Select the `src/` directory.
+7. Select the extracted extension directory containing
+   `manifest.json`, or the `src/` directory if using the repository.
 8. Enable Minimalist Tab and open a new tab.
 
 No dependency installation, compilation or build process is required.
