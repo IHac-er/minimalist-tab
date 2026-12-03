@@ -99,7 +99,7 @@ Compared with the default Edge new tab page with a wallpaper, Minimalist Tab dem
 
 ### Microsoft Edge Add-ons (Recommended)
 
-[![Get it for Microsoft Edge](https://img.shields.io/badge/Get%20it%20for-Microsoft%20Edge-0078D4)]([STORE_URL](https://microsoftedge.microsoft.com/addons/detail/minimalist-tab/fagkpmcdgcdmbkgfmcojkdjfcfkclnli))
+[![Get it for Microsoft Edge](https://img.shields.io/badge/Get%20it%20for-Microsoft%20Edge-0078D4)](https://microsoftedge.microsoft.com/addons/detail/minimalist-tab/fagkpmcdgcdmbkgfmcojkdjfcfkclnli)
 
 1. Visit the official Microsoft Edge Add-ons listing.
 2. Click **Get** and confirm the installation.
